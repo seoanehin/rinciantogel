@@ -1,0 +1,541 @@
+<!doctype html>
+<html amp lang="id-ID">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <script async src="https://cdn.ampproject.org/v0.js"></script>
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#02091d">
+  <meta property="og:url" content="https://rinciantogel.com/"/>
+  <meta property="og:site_name" content="BOTAKHOKI"/>
+  <meta property="og:image:alt" content="BOTAKHOKI"/>
+  <link rel="shortcut icon" href="https://imagesshop.io/images/2026/12/08/icon-BOTAKHOKI-rincian-togel.png">
+  <link rel="apple-touch-icon" href="https://imagesshop.io/images/2026/12/08/icon-BOTAKHOKI-rincian-togel.png">
+  <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@800;900&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="canonical" href="https://rinciantogel.com/">
+  <link rel="alternate" href="https://rinciantogel.com/" hreflang="id"/>
+  <title>BOTAKHOKI | Pusat Rincian Togel Online dan Informasi Data Angka Terlengkap</title>
+  <meta name="description" content="BOTAKHOKI menghadirkan pusat informasi rincian togel online, data angka, statistik permainan, serta wawasan digital yang tersusun secara informatif dan mudah dipahami.">
+
+  <style amp-boilerplate>
+    body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}
+  </style>
+  <noscript>
+    <style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style>
+  </noscript>
+
+  <style amp-custom>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #00030c;
+      min-height: 100vh;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 18px 12px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* ==========================================
+       BACKGROUND & PARTIKEL SUPER RAME (MECHA CHAOS)
+       ========================================== */
+    .hero-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      background: radial-gradient(circle at center, #00265c 0%, #000f30 45%, #00040e 100%);
+    }
+
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    .mecha-bg-particles {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    /* Partikel Roket, Laser, Spark, Armor */
+    .p-rocket {
+      position: absolute;
+      width: 4px;
+      height: 35px;
+      background: linear-gradient(to top, transparent, #003b91, #00bfff, #ffffff);
+      box-shadow: 0 0 15px #007bff, 0 0 20px #00bfff;
+      border-radius: 50% 50% 0 0;
+      opacity: 0;
+      animation: rocketFly 4.5s infinite linear;
+    }
+
+    .p-beam {
+      position: absolute;
+      width: 3px;
+      height: 200px;
+      opacity: 0;
+      animation: beamShoot 3.4s infinite ease-in-out;
+    }
+    .p-beam.blue { background: linear-gradient(to top, transparent, #003a8c, #36d9ff, #ffffff); box-shadow: 0 0 18px #0066e8; }
+    .p-beam.red { background: linear-gradient(to top, transparent, #004db8, #00bfff, #ffffff); box-shadow: 0 0 18px #00bfff; }
+    .p-beam.yellow { background: linear-gradient(to top, transparent, #002253, #007bff, #ffffff); box-shadow: 0 0 18px #007bff; }
+
+    .p-spark {
+      position: absolute;
+      width: 0;
+      height: 0;
+      border-left: 7px solid transparent;
+      border-right: 7px solid transparent;
+      border-bottom: 14px solid #19caff;
+      filter: drop-shadow(0 0 10px #007bff);
+      opacity: 0;
+      animation: sparkFloat 4.7s infinite ease-out;
+    }
+    .p-spark.red { border-bottom-color: #007bff; filter: drop-shadow(0 0 10px #00bfff); }
+    .p-spark.white { border-bottom-color: #ffffff; filter: drop-shadow(0 0 10px #36d9ff); }
+
+    .p-armor {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background-color: #0066e8;
+      box-shadow: 0 0 12px #00bfff;
+      transform: rotate(45deg);
+      opacity: 0;
+      animation: armorFly 5.5s infinite linear;
+    }
+
+    /* Sebaran Partikel */
+    .rk1 { left: 2%; bottom: -10%; animation-delay: 0s; }
+    .rk2 { left: 8%; bottom: -10%; animation-delay: 0.8s; }
+    .rk3 { left: 16%; bottom: -10%; animation-delay: 1.5s; }
+    .rk4 { left: 24%; bottom: -10%; animation-delay: 0.3s; }
+    .rk5 { left: 32%; bottom: -10%; animation-delay: 1.9s; }
+    .rk6 { left: 40%; bottom: -10%; animation-delay: 0.6s; }
+    .rk7 { left: 48%; bottom: -10%; animation-delay: 2.1s; }
+    .rk8 { left: 56%; bottom: -10%; animation-delay: 1.1s; }
+    .rk9 { left: 64%; bottom: -10%; animation-delay: 0.4s; }
+    .rk10 { left: 72%; bottom: -10%; animation-delay: 1.7s; }
+    .rk11 { left: 80%; bottom: -10%; animation-delay: 0.2s; }
+    .rk12 { left: 88%; bottom: -10%; animation-delay: 1.3s; }
+    .rk13 { left: 95%; bottom: -10%; animation-delay: 0.9s; }
+
+    .bm1 { left: 5%; top: -25%; animation-delay: 0.1s; transform: rotate(-25deg); }
+    .bm2 { left: 15%; top: -25%; animation-delay: 1.2s; transform: rotate(15deg); }
+    .bm3 { left: 25%; top: -25%; animation-delay: 0.5s; transform: rotate(-10deg); }
+    .bm4 { left: 35%; top: -25%; animation-delay: 1.8s; transform: rotate(20deg); }
+    .bm5 { left: 45%; top: -25%; animation-delay: 0.3s; transform: rotate(-15deg); }
+    .bm6 { left: 55%; top: -25%; animation-delay: 1.4s; transform: rotate(25deg); }
+    .bm7 { left: 65%; top: -25%; animation-delay: 0.7s; transform: rotate(-20deg); }
+    .bm8 { left: 75%; top: -25%; animation-delay: 1.9s; transform: rotate(10deg); }
+    .bm9 { left: 85%; top: -25%; animation-delay: 0.4s; transform: rotate(-15deg); }
+    .bm10 { left: 93%; top: -25%; animation-delay: 1.1s; transform: rotate(18deg); }
+
+    .sp1 { left: 4%; bottom: 2%; animation-delay: 0.2s; }
+    .sp2 { left: 12%; bottom: 8%; animation-delay: 1.3s; }
+    .sp3 { left: 20%; bottom: 5%; animation-delay: 0.6s; }
+    .sp4 { left: 28%; bottom: 12%; animation-delay: 2.0s; }
+    .sp5 { left: 36%; bottom: 4%; animation-delay: 0.9s; }
+    .sp6 { left: 44%; bottom: 10%; animation-delay: 1.6s; }
+    .sp7 { left: 52%; bottom: 6%; animation-delay: 0.1s; }
+    .sp8 { left: 60%; bottom: 14%; animation-delay: 2.2s; }
+    .sp9 { left: 68%; bottom: 3%; animation-delay: 0.7s; }
+    .sp10 { left: 76%; bottom: 9%; animation-delay: 1.4s; }
+    .sp11 { left: 84%; bottom: 15%; animation-delay: 0.5s; }
+    .sp12 { left: 92%; bottom: 7%; animation-delay: 1.8s; }
+
+    .am1 { left: 10%; bottom: -5%; animation-delay: 0.4s; }
+    .am2 { left: 26%; bottom: -5%; animation-delay: 1.7s; }
+    .am3 { left: 42%; bottom: -5%; animation-delay: 0.8s; }
+    .am4 { left: 58%; bottom: -5%; animation-delay: 2.3s; }
+    .am5 { left: 74%; bottom: -5%; animation-delay: 1.1s; }
+    .am6 { left: 90%; bottom: -5%; animation-delay: 0.3s; }
+
+    @keyframes rocketFly {
+      0% { transform: translateY(0) scale(0.7); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateY(-115vh) scale(1.5); opacity: 0; }
+    }
+
+    @keyframes beamShoot {
+      0% { transform: translateY(0) scaleY(0.4); opacity: 0; }
+      20% { opacity: 1; }
+      80% { opacity: 0.9; }
+      100% { transform: translateY(125vh) scaleY(1.8); opacity: 0; }
+    }
+
+    @keyframes sparkFloat {
+      0% { transform: translateY(0) rotate(0deg) scale(0.5); opacity: 0; }
+      20% { opacity: 1; }
+      80% { opacity: 0.8; }
+      100% { transform: translateY(-90vh) rotate(360deg) scale(1.4); opacity: 0; }
+    }
+
+    @keyframes armorFly {
+      0% { transform: translateY(0) rotate(0deg) scale(0.6); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.7; }
+      100% { transform: translateY(-110vh) rotate(720deg) scale(1.3); opacity: 0; }
+    }
+
+    /* ==========================================
+       CARD MECHA UTAMA
+       ========================================== */
+    .container {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .mecha-card {
+      width: 100%;
+      max-width: 440px;
+      background: linear-gradient(155deg, #020e29 0%, #010616 58%, #000000 100%);
+      border-radius: 16px;
+      border: 1px solid #168cff;
+      box-shadow: 0 16px 48px rgba(0,0,0,.65), 0 0 24px rgba(0,123,255,.30), inset 0 0 18px rgba(0,123,255,.12);
+      padding: 24px 18px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mecha-hud-grid {
+      position: absolute;
+      inset: 0;
+      background-image: 
+        linear-gradient(rgba(0, 120, 255, 0.12) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 120, 255, 0.12) 1px, transparent 1px);
+      background-size: 14px 14px;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .tech-corner {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border: 2px solid #00bfff;
+      pointer-events: none;
+      z-index: 5;
+    }
+    .corner-tl { top: 8px; left: 8px; border-right: none; border-bottom: none; }
+    .corner-tr { top: 8px; right: 8px; border-left: none; border-bottom: none; }
+    .corner-bl { bottom: 8px; left: 8px; border-right: none; border-top: none; }
+    .corner-br { bottom: 8px; right: 8px; border-left: none; border-top: none; }
+
+    /* LOGO */
+    .mecha-logo {
+      width: 100%;
+      max-width: 380px;
+      margin: 0 auto 16px;
+      display: block;
+      position: relative;
+      z-index: 4;
+      filter: drop-shadow(0 0 10px #007bff);
+    }
+
+    /* BANNER FRAME & LASER SCANNER */
+    .banner-frame {
+      position: relative;
+      z-index: 4;
+      border: 1px solid #0066e8;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 0 18px rgba(0,123,255,0.24);
+      margin-bottom: 20px;
+    }
+
+    .scan-line {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, #004db8, #00bfff, #004db8, transparent);
+      box-shadow: 0 0 10px #007bff;
+      z-index: 6;
+      animation: scanAnim 4s ease-in-out infinite alternate;
+    }
+
+    @keyframes scanAnim {
+      0% { top: 0%; }
+      100% { top: 96%; }
+    }
+
+    /* ==========================================
+       SPECIAL MECHA OVERDRIVE GIF BUTTONS
+       ========================================== */
+    .btn-group {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 4;
+    }
+
+    .mecha-btn {
+      flex: 1;
+      height: 50px;
+      line-height: 50px;
+      text-align: center;
+      font-family: 'Orbitron', sans-serif;
+      font-weight: 900;
+      font-size: 17px;
+      text-decoration: none;
+      border-radius: 10px;
+      position: relative;
+      overflow: hidden;
+      letter-spacing: 1px;
+      text-shadow: 0 1px 3px rgba(0,0,0,.5);
+    }
+
+    /* --- TOMBOL DAFTAR (OVERDRIVE RED & GOLD) --- */
+    .btn-red {
+      color: #ffffff;
+      background: linear-gradient(135deg, #079aff 0%, #005cda 55%, #003da6 100%);
+      border: 1px solid #55ddff;
+      animation: mechaPulseRed 2.4s infinite ease-in-out alternate;
+    }
+
+    /* --- TOMBOL LOGIN (OVERDRIVE GOLD & NEON) --- */
+    .btn-yellow {
+      color: #ffffff;
+      background: linear-gradient(135deg, #101d36 0%, #050b19 52%, #003b92 100%);
+      border: 1px solid #55ddff;
+      animation: mechaPulseYellow 2.4s infinite ease-in-out alternate;
+    }
+
+    /* KILATAN DOUBLE LASER SWEEP (EFEK GIF INTERAKTIF) */
+    .mecha-btn::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -100%;
+      width: 50%;
+      height: 200%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.9), transparent);
+      transform: rotate(35deg);
+      animation: laserSweep 3.5s infinite linear;
+    }
+
+    .mecha-btn::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -100%;
+      width: 20%;
+      height: 200%;
+      background: linear-gradient(90deg, transparent, #ffffff, transparent);
+      transform: rotate(35deg);
+      animation: laserSweep 3.5s 0.3s infinite linear;
+    }
+
+    /* KEYFRAMES SPECIAL ANIMATION BUTTONS */
+    @keyframes mechaPulseRed {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 10px rgba(0,123,255,0.7), inset 0 0 5px rgba(0,191,255,0.8);
+        filter: brightness(1) contrast(100%);
+      }
+      100% {
+        transform: scale(1.012);
+        box-shadow: 0 0 19px rgba(0,123,255,.55), inset 0 0 8px rgba(255,255,255,.18);
+        filter: brightness(1.09);
+      }
+    }
+
+    @keyframes mechaPulseYellow {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 10px rgba(0,77,184,0.8), inset 0 0 5px rgba(255,255,255,0.7);
+        filter: brightness(1) contrast(100%);
+      }
+      100% {
+        transform: scale(1.012);
+        box-shadow: 0 0 15px rgba(0,123,255,.38), inset 0 0 8px rgba(0,191,255,.3);
+        filter: brightness(1.09);
+      }
+    }
+
+    /* EFEK GETAR/GLITCH HUD MECHA BERKALA */
+    @keyframes mechaShake {
+      0%, 92%, 100% { transform: translateY(0) rotate(0deg); }
+      93% { transform: translateY(-2px) rotate(-1deg); }
+      95% { transform: translateY(2px) rotate(1deg); }
+      97% { transform: translateY(-1px) rotate(0deg); }
+    }
+
+    @keyframes laserSweep {
+      0% { left: -100%; }
+      100% { left: 160%; }
+    }
+
+    /* FOOTER TEKS */
+    .mecha-title {
+      font-size: 12px;
+      text-align: center;
+      font-weight: 800;
+      line-height: 1.65;
+      color: #ffffff;
+      text-shadow: 0 0 10px #007bff;
+      margin-bottom: 14px;
+      position: relative;
+      z-index: 4;
+      text-transform: uppercase;
+    }
+
+    .mecha-copyright {
+      font-size: 11px;
+      text-align: center;
+      color: #ffffff;
+      position: relative;
+      z-index: 4;
+      font-weight: bold;
+    }
+    @media (max-width: 360px) {
+      .mecha-card { padding: 18px 12px 16px; }
+      .btn-group { gap: 9px; }
+      .mecha-btn { font-size: 14px; letter-spacing: .5px; }
+      .mecha-title { font-size: 11px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .p-rocket, .p-beam, .p-spark, .p-armor, .scan-line, .mecha-btn, .mecha-btn::before, .mecha-btn::after { animation: none; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- BACKGROUND DENGAN PARTIKEL MECHA SUPER RAME -->
+  <div class="hero-bg">
+    <div class="mecha-bg-particles">
+      <!-- Roket / Rudal Terbang -->
+      <div class="p-rocket rk1"></div>
+      <div class="p-rocket rk2"></div>
+      <div class="p-rocket rk3"></div>
+      <div class="p-rocket rk4"></div>
+      <div class="p-rocket rk5"></div>
+      <div class="p-rocket rk6"></div>
+      <div class="p-rocket rk7"></div>
+      <div class="p-rocket rk8"></div>
+      <div class="p-rocket rk9"></div>
+      <div class="p-rocket rk10"></div>
+      <div class="p-rocket rk11"></div>
+      <div class="p-rocket rk12"></div>
+      <div class="p-rocket rk13"></div>
+
+      <!-- Sinar Laser Beam -->
+      <div class="p-beam blue bm1"></div>
+      <div class="p-beam red bm2"></div>
+      <div class="p-beam yellow bm3"></div>
+      <div class="p-beam red bm4"></div>
+      <div class="p-beam blue bm5"></div>
+      <div class="p-beam yellow bm6"></div>
+      <div class="p-beam red bm7"></div>
+      <div class="p-beam blue bm8"></div>
+      <div class="p-beam yellow bm9"></div>
+      <div class="p-beam red bm10"></div>
+
+      <!-- Percikan Energi Spark -->
+      <div class="p-spark sp1"></div>
+      <div class="p-spark red sp2"></div>
+      <div class="p-spark white sp3"></div>
+      <div class="p-spark sp4"></div>
+      <div class="p-spark red sp5"></div>
+      <div class="p-spark white sp6"></div>
+      <div class="p-spark sp7"></div>
+      <div class="p-spark red sp8"></div>
+      <div class="p-spark white sp9"></div>
+      <div class="p-spark sp10"></div>
+      <div class="p-spark red sp11"></div>
+      <div class="p-spark white sp12"></div>
+
+      <!-- Pecahan Armor Melayang -->
+      <div class="p-armor am1"></div>
+      <div class="p-armor am2"></div>
+      <div class="p-armor am3"></div>
+      <div class="p-armor am4"></div>
+      <div class="p-armor am5"></div>
+      <div class="p-armor am6"></div>
+    </div>
+  </div>
+
+  <!-- CONTAINER KARTU UTAMA -->
+  <div class="container">
+    <div class="mecha-card">
+
+      <!-- Bingkai Sudut Tech -->
+      <div class="tech-corner corner-tl"></div>
+      <div class="tech-corner corner-tr"></div>
+      <div class="tech-corner corner-bl"></div>
+      <div class="tech-corner corner-br"></div>
+
+      <!-- Grid HUD Layer -->
+      <div class="mecha-hud-grid"></div>
+
+      <!-- Logo GIF BOTAKHOKI -->
+      <div class="mecha-logo">
+        <amp-img 
+          src="https://imagesshop.io/images/2026/12/08/logo-BOTAKHOKI-rincian-togel.webp" 
+          width="380" 
+          height="109" 
+          layout="responsive" 
+          alt="BOTAKHOKI Logo">
+        </amp-img>
+      </div>
+
+      <!-- Banner Gambar + Laser Scan Line -->
+      <div class="banner-frame">
+        <div class="scan-line"></div>
+        <amp-img 
+          src="https://imagesshop.io/images/2026/12/08/banner-BOTAKHOKI-rincian-togel.png" 
+          width="600" 
+          height="600" 
+          layout="responsive" 
+          alt="BOTAKHOKI Banner">
+        </amp-img>
+      </div>
+
+      <!-- TOMBOL DAFTAR & LOGIN SPECIAL OVERDRIVE MECHA -->
+      <div class="btn-group">
+        <a href="https://shorturlmhg.com/clsbotak" class="mecha-btn btn-red" target="_blank" rel="nofollow noopener">DAFTAR</a>
+        <a href="https://shorturlmhg.com/clsbotak" class="mecha-btn btn-yellow" target="_blank" rel="nofollow noopener">LOGIN</a>
+      </div>
+
+      <!-- Judul SEO -->
+      <div class="mecha-title">
+        BOTAKHOKI | Pusat Rincian Togel Online dan Informasi Data Angka Terlengkap
+      </div>
+
+      <!-- Footer Hak Cipta -->
+      <div class="mecha-copyright">
+          Made By BOTAKHOKI | <span style="color: #ffffff;">SEO CULANSENG</span>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
